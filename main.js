@@ -684,24 +684,36 @@ function showMessage() {
 function showNextMessage() {
     const messageText = document.getElementById("messageText");
     messageStep++;
+
     if (messageStep === 1) {
-        messageText.innerHTML = "But anyways.. dun sa readings, I realized na maybe we can work it out. I’m sorry na lagi tayo nag aaway lately, but I really hope we get through it.";
-    } else if (messageStep === 2) {
-        messageText.innerHTML = "Since it’s Feb 14/15 na niyan by the time you’re reading this, I’m happy that it means we’re still going. It’s a bit unstable ngayon sa atin as we know, very close to breakups and all. I really hope na if may nagawa or nasabi ako, sana pagbigyan mo pa ako lol.";
-    } else if (messageStep === 3) {
-        messageText.innerHTML = "I’m still immature and hotheaded pa rin, and I really don't want to lose you. You give me love and lots of opportunities to know more.";
-    } else if (messageStep === 4) {
-        messageText.innerHTML = "You said na you lied sakin for the sake that I don’t think damaged goods ka, but mali ka dun, hindi ka naman object to be goods in the first place.";
-    } else if (messageStep === 5) {
-        messageText.innerHTML = "That was before we knew each other and you were forced to carry the burden na namanipulated ka, I will carry that burden with you as long as you let me.";
-    } else if (messageStep === 6) {
-        messageText.innerHTML = "I love you for who you are, and not your past or body. But still, I love you pa rin because of you lang, you’re so beautiful in and out na I think I’m so blessed to have you.";
-    }
-      else if (messageStep === 7) {
-        messageText.innerHTML = "Anyways, medyo late na so medyo fuzzy ako ngayon. But thanks sobra. I want my children to have the eyes of someone who I will never forget to think about — you.";
-    }
-      else if (messageStep === 8) {
-        messageText.innerHTML = "Have fun sa valentines!!! Di ko inupdate yung sa github, but it's reactivated so you can access it naman to see the 'proposal' pa rin.";
+        messageText.innerHTML = "I don’t really know how to start this, but I think I need to say something that I’ve been thinking about for a while now.";
+    } 
+    else if (messageStep === 2) {
+        messageText.innerHTML = "These past few months haven’t been easy for us. We’ve had so many arguments, misunderstandings, and moments where it felt like we were already close to giving up.";
+    } 
+    else if (messageStep === 3) {
+        messageText.innerHTML = "And honestly, I’ve been thinking about everything that happened between us. The fights, the pain, and the times where we questioned if we could still continue.";
+    } 
+    else if (messageStep === 4) {
+        messageText.innerHTML = "But before you start crying your eyes out like the rain outside, I just want you to know...";
+    } 
+    else if (messageStep === 5) {
+        messageText.innerHTML = "Happy 2nd year of our school year together! This is the breakup prank I made for you 😭😭😭 I’m sorry if you actually thought I was leaving.";
+    } 
+    else if (messageStep === 6) {
+        messageText.innerHTML = "I know that was evil, but I never got to make a message celebrating your 2nd year sa UA, but I hope you know I made this because I wanted to remind you how much you mean to me. Almost one year na since we first got to know each other, and I still can’t believe how unexpected everything was.";
+    } 
+    else if (messageStep === 7) {
+        messageText.innerHTML = "I never expected to meet someone like you in the place where we did, but somehow we found each other. Through all the laughs, memories, and even the times we almost broke up, I’m glad we stayed.";
+    } 
+    else if (messageStep === 8) {
+        messageText.innerHTML = "I still remember yung trip natin nung Valentines, our trip to Arayat, our moments sa Angeles, the cafes we went to, and all the little memories that made our time together special.";
+    } 
+    else if (messageStep === 9) {
+        messageText.innerHTML = "I made this message on August 3, and I just want to say that I’m really happy you’re still here, even if you never liked this environment. Thank you for choosing to stay, for giving us chances, and for being part of my life.";
+    } 
+    else if (messageStep === 10) {
+        messageText.innerHTML = "I hope you liked the breakup prank (and I hope you forgive me for making you panic 😭). I will always be there for you sa assumption, baby. I love you.";
         document.getElementById("nextBtn").style.display = "none";
         document.getElementById("askOutBtn").style.display = "block";
     }
