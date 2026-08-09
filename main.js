@@ -674,7 +674,7 @@ function showMessage() {
     const messageText = document.getElementById("messageText");
     const nextBtn = document.getElementById("nextBtn");
     messageStep = 0
-    messageText.innerHTML = "Hey lol. It’s 1:10AM Jan 24, shortly after I got home sa concert. Thanks para dun sa kwek-kwek pala lol, I really appreciated it sobra.";
+    messageText.innerHTML = "Hey lol. It’s 10PM Aug 3, after I got home sa school. I have a message for you in a few days, though di ko muna to' i-lalagay sa website, kasi predict ko vivisit ka sa website na to'";
     messageBox.style.display = "flex"; // Show the message box
     nextBtn.style.display = "block";
     // pause the game loop/updates
