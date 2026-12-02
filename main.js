@@ -686,37 +686,8 @@ function showNextMessage() {
     messageStep++;
 
     if (messageStep === 1) {
-        messageText.innerHTML = "I don’t really know how to start this, but I think I need to say something that I’ve been thinking about for a while now.";
+        messageText.innerHTML = "I will always love you.";
     } 
-    else if (messageStep === 2) {
-        messageText.innerHTML = "These past few months haven’t been easy for us. We’ve had so many arguments, misunderstandings, and moments where it felt like we were already close to giving up.";
-    } 
-    else if (messageStep === 3) {
-        messageText.innerHTML = "And honestly, I’ve been thinking about everything that happened between us. The fights, the pain, and the times where we questioned if we could still continue.";
-    } 
-    else if (messageStep === 4) {
-        messageText.innerHTML = "But before you start crying your eyes out like the rain outside, I just want you to know...";
-    } 
-    else if (messageStep === 5) {
-        messageText.innerHTML = "Happy 2nd year of our school year together! This is the breakup prank I made for you 😭😭😭 I’m sorry if you actually thought I was leaving.";
-    } 
-    else if (messageStep === 6) {
-        messageText.innerHTML = "I know that was evil, but I never got to make a message celebrating your 2nd year sa UA, but I hope you know I made this because I wanted to remind you how much you mean to me. Almost one year na since we first got to know each other, and I still can’t believe how unexpected everything was.";
-    } 
-    else if (messageStep === 7) {
-        messageText.innerHTML = "I never expected to meet someone like you in the place where we did, but somehow we found each other. Through all the laughs, memories, and even the times we almost broke up, I’m glad we stayed.";
-    } 
-    else if (messageStep === 8) {
-        messageText.innerHTML = "I still remember yung trip natin nung Valentines, our trip to Arayat, our moments sa Angeles, the cafes we went to, and all the little memories that made our time together special.";
-    } 
-    else if (messageStep === 9) {
-        messageText.innerHTML = "I made this message on August 3, and I just want to say that I’m really happy you’re still here, even if you never liked this environment. Thank you for choosing to stay, for giving us chances, and for being part of my life.";
-    } 
-    else if (messageStep === 10) {
-        messageText.innerHTML = "I hope you liked the breakup prank (and I hope you forgive me for making you panic 😭). I will always be there for you sa assumption, baby. I love you.";
-        document.getElementById("nextBtn").style.display = "none";
-        document.getElementById("askOutBtn").style.display = "block";
-    }
 }
 
 // askOutBtn: hide overlay and resume game
